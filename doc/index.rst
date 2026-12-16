@@ -69,6 +69,7 @@ interfaces, and can be installed from PyPI, with:
    Calibration tools <calibration_tools>
    analysis
    Test Suite <test_suite>
+   CLI <cli>
    api
 
 
